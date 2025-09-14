@@ -1,0 +1,13 @@
+# Finding-largest-number-in-array
+First Leet code question 
+class Solution {
+    public int largestElement(int[] nums) {
+    int largest=nums[0];
+    for(int i = 1 ; i < nums.length ; i++ ){
+        if (largest<nums[i]) {
+            largest=nums[i];
+            }
+    }
+    return largest;
+    }
+}
